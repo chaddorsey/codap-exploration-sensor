@@ -73,6 +73,9 @@ button:disabled { opacity: .5; cursor: default; }
 .counts .cbar { display: inline-block; height: 8px; min-width: 0; background: var(--bar); border-radius: 0 4px 4px 0; vertical-align: middle; max-width: calc(100% - 28px); }
 .counts .cval { margin-left: 6px; font-variant-numeric: tabular-nums; color: var(--text-2); }
 .counts tr.zero { color: var(--muted); }
+.counts .fam-head th { padding-top: 8px; font-weight: 600; color: var(--text-2); }
+.counts tbody:first-of-type .fam-head th { padding-top: 0; }
+.counts .fam-related .cbar { opacity: .55; }
 .fam { display: inline-block; min-width: 46px; margin-right: 6px; padding: 0 4px; border-radius: 3px; font-size: 10px; text-align: center; background: var(--surface-2); color: var(--text-2); }
 .feed .fam { min-width: 0; }
 .feed { list-style: none; padding: 0; margin: 0; font-size: 12px; max-height: 190px; overflow-y: auto; }

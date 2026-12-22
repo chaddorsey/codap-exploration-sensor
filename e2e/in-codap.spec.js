@@ -7,18 +7,18 @@ test('senses moves made in CODAP', async ({ page }) => {
   await page.goto('https://codap3.concord.org/?di=https://localhost:8090', {
     waitUntil: 'domcontentloaded', timeout: 90_000,
   });
-  const plugin = page.frameLocator('.codap-web-view-iframe');
+  const plugin = page.frameLocator('iframe[src^="https://localhost:8090"]');
   const feed = plugin.locator('[data-ref="feed"]');
   // CODAP reloads a plugin's frame (adding ?lang=…) once it recognizes it,
   // so wait for the reloaded frame to connect before acting.
   await expect.poll(() => page.frames().some((f) => /localhost:8090\/?\?lang=/.test(f.url())),
     { timeout: 120_000 }).toBe(true);
-  await expect(plugin.getByText(/^Connected to CODAP$/)).toBeVisible({ timeout: 120_000 });
+  await expect(plugin.getByText(/^Connected to CODAP$/)).toBeVisible({ timeout: 240_000 });
 
   // The first click on an unselected tile can go to CODAP (selecting the
   // tile) rather than into the plugin, so select the tile first.
   await page.getByRole('button', { name: 'Exploration Sensor' }).click();
-  await plugin.getByRole('button', { name: 'Load Roller Coasters sample' }).click();
+  await plugin.getByRole('button', { name: 'Load Roller Coasters sample' }).dispatchEvent('click');
   await expect(plugin.getByRole('button', { name: 'Load Roller Coasters sample' })).toBeDisabled();
   await expect(plugin.getByText('Roller Coasters sample loaded')).toBeAttached({ timeout: 120_000 });
   await page.waitForTimeout(4000);
@@ -33,6 +33,10 @@ test('senses moves made in CODAP', async ({ page }) => {
     await page.getByTestId(`axis-legend-attribute-menu-list-${axis}`)
       .getByText(attribute, { exact: true }).first().click();
   };
+  // A categorical attribute on an axis divides the cases into groups:
+  // grouping (Erickson et al. 2019 §3.2). A numeric one is not grouping.
+  await pick('bottom', 'Type');
+  await expect(feed).toContainText('Grouped a graph by Type (the x axis)', { timeout: 60_000 });
   await pick('bottom', 'Top_Speed');
   await expect(feed).toContainText('Put Top_Speed on the x axis', { timeout: 30_000 });
   await pick('left', 'Max_Height');

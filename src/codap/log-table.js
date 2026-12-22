@@ -14,7 +14,7 @@ const ATTRIBUTES = [
   { name: 'id', type: 'numeric', description: 'Order the move was sensed in' },
   { name: 'time', type: 'date', description: 'Clock time the move was sensed' },
   { name: 'elapsed', type: 'numeric', unit: 's', description: 'Seconds since the sensor session began' },
-  { name: 'family', type: 'categorical', description: 'data, graph, inspect or revise' },
+  { name: 'family', type: 'categorical', description: 'data (one of the six core data moves of Erickson et al. 2019), beyond (alters the data, not one of the six) or related (not a data move)' },
   { name: 'move', type: 'categorical' },
   { name: 'kind', type: 'categorical' },
   { name: 'confidence', type: 'categorical', description: 'verified = op seen live in CODAP; inferred = op name assumed' },

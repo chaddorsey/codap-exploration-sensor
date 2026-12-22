@@ -7,7 +7,7 @@
  * and session controls.
  */
 import { EXPLORATION_STATES } from '../model/exploration-classifier.js';
-import { MOVES } from '../sensing/moves.js';
+import { FAMILIES, MOVES } from '../sensing/moves.js';
 import { createTimeline } from './timeline.js';
 
 const PROMPTS = [
@@ -121,11 +121,15 @@ export function createPanel(root, { classifier, log, actions }) {
     const counts = log.counts();
     const max = Math.max(1, ...Object.values(counts));
     ref('total').textContent = `(${log.entries.length})`;
-    ref('counts').innerHTML = `<thead class="sr-only"><tr><th>Move</th><th>Count</th></tr></thead><tbody>${
-      MOVES.map(({ move, label, family }) => `<tr class="${counts[move] ? '' : 'zero'}">
-        <th scope="row"><span class="fam fam-${family}">${family}</span>${label}</th>
-        <td><span class="cbar" style="width:${(counts[move] / max) * 100}%"></span><span class="cval">${counts[move]}</span></td>
-      </tr>`).join('')}</tbody>`;
+    // One group per family, as in Erickson et al. (2019): the six core data
+    // moves, other actions that alter the data, and related activities.
+    ref('counts').innerHTML = `<thead class="sr-only"><tr><th>Move</th><th>Count</th></tr></thead>${
+      Object.entries(FAMILIES).map(([family, title]) => `<tbody class="fam-${family}">
+        <tr class="fam-head"><th scope="rowgroup" colspan="2">${title}</th></tr>${
+        MOVES.filter((m) => m.family === family).map(({ move, label }) => `<tr class="${counts[move] ? '' : 'zero'}">
+          <th scope="row">${label}</th>
+          <td><span class="cbar" style="width:${(counts[move] / max) * 100}%"></span><span class="cval">${counts[move]}</span></td>
+        </tr>`).join('')}</tbody>`).join('')}`;
     const recent = log.entries.slice(-FEED_LENGTH).reverse();
     ref('feed-empty').hidden = recent.length > 0;
     ref('feed').replaceChildren(...recent.map((entry) => {

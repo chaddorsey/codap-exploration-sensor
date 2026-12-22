@@ -3,9 +3,11 @@
 A [CODAP](https://codap.concord.org) plugin that watches what a student does in
 CODAP and shows, live:
 
-- **the moves they make** — data moves such as filtering, grouping,
-  summarizing and calculating, plus making graphs, assigning axes, adding
-  models, selecting cases and deleting things;
+- **the moves they make**: the six data moves of Erickson et al. (2019)
+  (filtering, grouping, summarizing, calculating, merging/joining and making
+  hierarchy), plus sorting, and related activities such as making graphs,
+  adding models and selecting cases, kept separate because they change no
+  data;
 - **an estimate of what kind of exploration they are in right now** —
   orienting, constructing, inspecting, refining or inactive — and how that has
   changed over the session, from a small model fitted to CODAP logs.
@@ -48,21 +50,28 @@ you turn on table recording (below).
 
 ## What it senses, and how sure it is
 
-Every rule matches one CODAP notification. Each sensed move is tagged
-**verified** (that exact notification was observed in a live CODAP) or
-**inferred** (the rule matches an operation name that has not been observed
-yet). The full table, with the evidence for each row, is in
-[docs/moves.md](docs/moves.md).
+The categories follow Erickson, Wilkerson, Finzer & Reichsman, *Data Moves*
+(Technology Innovations in Statistics Education 12(1), 2019,
+https://doi.org/10.5070/T5121038001), which defines a data move as *"an
+action that alters a dataset’s contents, structure, or values"*. The plugin
+keeps to that definition, so it reports three families:
 
 | Family | Moves |
 |---|---|
-| Data moves | filtering (hiding/showing cases, deleting cases, hiding attributes), grouping, summarizing (measures and aggregate formulas), calculating (new attributes and formulas), making hierarchy, merging/new data, sorting |
-| Graph moves | making a graph or map, putting an attribute on an axis, adding a model (least-squares line and others) |
-| Inspecting | selecting cases (a drag selection counts once) |
-| Revising | deleting a tile or an attribute |
+| **Data moves**: the paper's six core moves | filtering (hiding, showing or deleting cases), grouping (a **categorical** attribute on a graph axis or legend), summarizing (a formula with an aggregate such as `mean(`), calculating (a new attribute or any other formula), merging/joining (a lookup formula), making hierarchy |
+| **Beyond the core six**: alters the data, not one of the six | sorting (the paper's own candidate), hiding or deleting an attribute |
+| **Related activities**: not data moves | making a graph or map, putting a numeric attribute on a graph, adding a measure (Mean, Median …) to a graph, adding a model, selecting cases, adding a dataset, closing a tile |
 
-Data moves follow Erickson, Wilkerson, Finzer & Reichsman, *Data Moves*
-(Technology Innovations in Statistics Education 12(1), 2019).
+A plotted Mean is not summarizing, because the paper's summarizing records
+the statistic in the data. A numeric legend is not grouping, because it makes
+no groups. And a new dataset is not merging, because merging combines
+datasets. [docs/moves.md](docs/moves.md) quotes the paper's definition for
+each move and gives the evidence for each rule.
+
+Every rule matches one CODAP notification. Each sensed move is tagged
+**verified** (that exact notification was observed in a live CODAP) or
+**inferred** (the rule matches an operation name that has not been observed
+yet).
 
 ## About the model
 
@@ -127,16 +136,21 @@ interface: it loads the sample, makes a graph, assigns both axes, adds a
 least-squares line, selects a case and hides the unselected cases, and checks
 each move appears in the feed. It needs the dev server running and Google
 Chrome installed, opens a visible window, and takes about 7 minutes, most of
-it CODAP pausing after data loads.
+it CODAP pausing after data loads. It was written against CODAP v3.1.1 and
+passed there (2026-10-13). On v3.2.1 (2026-12-22) it does not yet run: CODAP
+changed the graph's attribute menu, so the step that picks an attribute for
+an axis needs updating.
 
 ### Adding a move
 
-1. Do the action in CODAP with the plugin open, then run
+1. Check where the action belongs under the paper's definition (does it
+   alter the dataset's contents, structure or values?).
+2. Do the action in CODAP with the plugin open, then run
    `__explorationSensor.raw` in the browser console with the plugin's frame
    selected. It holds the last 200 notifications.
-2. Add a rule in `src/sensing/moves.js`, and a test in `test/moves.test.js`
+3. Add a rule in `src/sensing/moves.js`, and a test in `test/moves.test.js`
    using the payload you saw.
-3. Add a row to `docs/moves.md`, marked verified, with the date and CODAP
+4. Add a row to `docs/moves.md`, marked verified, with the date and CODAP
    version.
 
 ### Things worth knowing about CODAP's plugin API
@@ -149,6 +163,9 @@ Learned while building this, measured on codap3.concord.org v3.1.1 (October
   tables, and the change still happens. So this plugin retries its first
   connection, retries reads, and confirms slow writes by reading back rather
   than treating a timeout as failure (`src/codap/settle.js`).
+- On v3.2.1 (December 2026) the sample's case table appeared but could not
+  be confirmed within 60 seconds, so the plugin now waits up to three
+  minutes before reporting a slow write as failed.
 - CODAP reloads a plugin's frame once, adding `?lang=…&locale=…` to its
   address, when it first recognizes the frame as a plugin.
 - `documentChangeNotice / dataContextCountChanged` also fires when a graph is

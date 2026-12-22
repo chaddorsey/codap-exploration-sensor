@@ -1,8 +1,11 @@
 import './styles.css';
 import { createCodapConnection } from './codap/connection.js';
 import { ensureLogTable, writeLogEntries, LOG_CONTEXT } from './codap/log-table.js';
+import { attributeType } from './codap/attribute-type.js';
 import { ExplorationClassifier } from './model/exploration-classifier.js';
-import { classifyMove, needsDatasetCountCheck } from './sensing/moves.js';
+import {
+  classifyMove, needsAttributeType, needsDatasetCountCheck, withAttributeType,
+} from './sensing/moves.js';
 import { MoveLog, toCsv } from './sensing/move-log.js';
 import { ensureCoasters } from './fixtures/roller-coasters.js';
 import { createPanel } from './ui/panel.js';
@@ -29,13 +32,16 @@ codap.onNotification((notification) => {
   const sensed = classifyMove(notification);
   if (needsDatasetCountCheck(sensed)) {
     datasetCountRose().then((rose) => { if (rose) log.add(sensed); });
+  } else if (needsAttributeType(sensed)) {
+    // Grouping only with a categorical attribute (Erickson et al. 2019 §3.2).
+    attributeType(codap, sensed.detail).then((type) => log.add(withAttributeType(sensed, type)));
   } else if (sensed) {
     log.add(sensed);
   }
 });
 
 // dataContextCountChanged also fires when no dataset was added (e.g. making a
-// graph), so a merge is only sensed when the student's dataset count rises.
+// graph), so a new dataset is only sensed when the student's dataset count rises.
 let datasetCount = null;
 async function countDatasets() {
   try {

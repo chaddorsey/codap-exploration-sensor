@@ -7,8 +7,10 @@
  * 2 s on most attempts). So a timed-out write is not a failed write: `settle`
  * polls `check()` until the change shows up, and only then gives up.
  */
-// Long, because each check is a read that may itself retry for ~20 s.
-const VERIFY_FOR_MS = 60_000;
+// Long, because each check is a read that may itself retry for ~20 s. On
+// codap3.concord.org v3.2.1 (2026-12-22) the sample's case table existed but
+// was not confirmed within 60 s, so the load reported failure; hence 180 s.
+const VERIFY_FOR_MS = 180_000;
 // Gentle: CODAP can stall its main thread for ~18 s after creating a table.
 const POLL_MS = 1500;
 
