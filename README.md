@@ -33,6 +33,7 @@ you turn on table recording (below).
 | **Right now** | The model's most likely state, its probability, and all five state probabilities. Below 55% it says **Uncertain** rather than guess. |
 | **Over time** | One column per 10 seconds (the last ten minutes), stacked by state probability. A dot under a column means moves were sensed in that interval. Hover or tab to a column for details. |
 | **Moves sensed** | A count of each kind of move, and the most recent moves in plain language. |
+| **Learning progressions** (collapsed) | Gauges for the draft data science Learning Progressions: which patterns have been seen, with statement codes, and the size of each dataset in use. See below. |
 | **Research signals** (collapsed) | The model's near-term "proxy" meter and a possible teacher prompt. Read the caveats in [docs/model-card.md](docs/model-card.md) before using either. |
 
 ### Saving and exporting
@@ -72,6 +73,29 @@ Every rule matches one CODAP notification. Each sensed move is tagged
 **verified** (that exact notification was observed in a live CODAP) or
 **inferred** (the rule matches an operation name that has not been observed
 yet).
+
+## Learning-progression gauges
+
+Under **Learning progressions**, the tile shows 27 gauges built from the move
+log, plus the size of the student's datasets. Each gauge watches for a pattern
+and lists the codes of the statements it gives evidence for in the draft data
+science Learning Progressions (Winter 2027 V2). Examples of patterns:
+
+- a scatterplot of two numeric attributes;
+- a measure on a grouped graph;
+- a category made with a formula and then used for grouping.
+
+A gauge shows that a student did something, not that they understood it.
+
+[docs/learning-progressions.md](docs/learning-progressions.md) explains how
+all 718 statements were catalogued:
+
+- 49 are sensed by a move;
+- 107 are measured by a gauge;
+- 31 could be measured with more work;
+- 531 need other evidence, such as the student's own words.
+
+It also lists what the gauges have not yet been checked against in live CODAP.
 
 ## About the model
 

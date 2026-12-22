@@ -88,15 +88,16 @@ const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 const isComponent = (resource) => resource === 'component' || resource.startsWith('component[');
 
 /** A formula's move: joining, summarizing (aggregate) or calculating. */
-function formulaMove(formula, context) {
+function formulaMove(formula, context, attribute) {
+  const detail = { context, formula, attribute };
   if (JOIN_FN.test(formula)) {
-    return { move: 'merging', kind: 'join', confidence: 'inferred', detail: { context, formula },
+    return { move: 'merging', kind: 'join', confidence: 'inferred', detail,
       description: `Joined data from another dataset: ${formula}` };
   }
   return AGGREGATE_FN.test(formula)
-    ? { move: 'summarizing', kind: 'formula', confidence: 'verified', detail: { context, formula },
+    ? { move: 'summarizing', kind: 'formula', confidence: 'verified', detail,
       description: `Summarized with a formula: ${formula}` }
-    : { move: 'calculating', kind: 'formula', confidence: 'verified', detail: { context, formula },
+    : { move: 'calculating', kind: 'formula', confidence: 'verified', detail,
       description: `Calculated with a formula: ${formula}` };
 }
 
@@ -152,8 +153,8 @@ function senseComponent(op, values) {
 
 function senseDataset(op, values, context) {
   if (op === 'createAttributes' || op === 'updateAttributes') {
-    const formula = values?.result?.attrs?.find?.((a) => a?.formula)?.formula;
-    if (formula) return formulaMove(formula, context);
+    const withFormula = values?.result?.attrs?.find?.((a) => a?.formula);
+    if (withFormula) return formulaMove(withFormula.formula, context, withFormula.name);
     if (op === 'updateAttributes') return null; // a rename or type change
     // §3.4: calculating is creating a new attribute, usually from a formula.
     return { move: 'calculating', kind: 'newColumn', confidence: 'verified',

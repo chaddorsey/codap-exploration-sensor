@@ -3,11 +3,13 @@
  *   Right now   — the model's current state and its five probabilities
  *   Over time   — the timeline chart (./timeline.js)
  *   Moves       — counts per sensed move, and the most recent moves
+ *   Learning progressions — gauges over the move log (../sensing/lp-gauges.js)
  * plus research signals (proxy meter, teacher prompt) behind a disclosure,
  * and session controls.
  */
 import { EXPLORATION_STATES } from '../model/exploration-classifier.js';
 import { FAMILIES, MOVES } from '../sensing/moves.js';
+import { evaluateGauges } from '../sensing/lp-gauges.js';
 import { createTimeline } from './timeline.js';
 
 const PROMPTS = [
@@ -59,6 +61,15 @@ const TEMPLATE = `
     <ol class="feed" data-ref="feed"></ol>
     <p class="muted" data-ref="feed-empty">Try a data move in CODAP: filter, group, summarize or calculate.</p>
   </section>
+
+  <details class="lp" data-ref="lp">
+    <summary>Learning progressions <span class="muted" data-ref="lp-total"></span></summary>
+    <p class="muted lp-note">Evidence that the student did what a statement names,
+      not that they understood it. Codes are from the draft Learning Progressions
+      (Winter 2027 V2).</p>
+    <p class="lp-data" data-ref="lp-data"></p>
+    <div data-ref="lp-gauges"></div>
+  </details>
 
   <details class="research">
     <summary>Research signals</summary>
@@ -148,10 +159,23 @@ export function createPanel(root, { classifier, log, actions }) {
     }));
   };
 
+  const renderGauges = () => {
+    const gauges = evaluateGauges(log.entries);
+    ref('lp-total').textContent = `(${gauges.filter((g) => g.met).length} of ${gauges.length})`;
+    const groups = [...new Set(gauges.map((g) => g.group))];
+    ref('lp-gauges').innerHTML = groups.map((group) => `<h3>${group}</h3><ul class="gauges">${
+      gauges.filter((g) => g.group === group).map((g) => `<li class="${g.met ? 'met' : ''}">
+        <span class="gmark" aria-hidden="true">${g.met ? '✓' : '·'}</span>
+        <span class="glabel">${g.label}<span class="sr-only">${g.met ? ', seen' : ', not seen yet'}</span>${
+          g.met ? ` <span class="muted">${g.id === 'cycles' ? `${g.value} returns` : `×${g.count}`}${g.confidence === 'inferred' ? ', inferred' : ''}</span>` : ''}</span>
+        <span class="gcodes muted">${g.codes.join(' ')}</span></li>`).join('')}</ul>`).join('');
+  };
+
   let lastAnnounce = 0;
   classifier.addEventListener('update', (event) => renderModel(event.detail));
   log.addEventListener('change', (event) => {
     renderMoves();
+    renderGauges();
     const { entry, isNew } = event.detail;
     if (isNew && entry && performance.now() - lastAnnounce > 3000) {
       lastAnnounce = performance.now();
@@ -168,6 +192,7 @@ export function createPanel(root, { classifier, log, actions }) {
 
   renderModel(classifier.snapshot());
   renderMoves();
+  renderGauges();
 
   return {
     /** true, false, 'connecting' or 'waiting' (still retrying; no banner yet). */
@@ -186,5 +211,11 @@ export function createPanel(root, { classifier, log, actions }) {
       root.querySelector('[data-action="record"]').checked = on;
     },
     notify(message) { ref('announce').textContent = message; },
+    /** Dataset size and completeness, as context for the gauges. */
+    setProfiles(profiles) {
+      ref('lp-data').textContent = profiles.map((p) => `${p.name}: ${p.cases ?? '?'} cases, ${
+        p.attributes ?? '?'} attributes${p.band ? ` (B.4.3a size for grades ${p.band})` : ''}${
+        p.missingShare != null ? `, ${Math.round(p.missingShare * 100)}% of cells blank` : ''}`).join('; ');
+    },
   };
 }

@@ -1,0 +1,6025 @@
+{
+ "about": "How the Exploration Sensor can give evidence for each statement of the draft data science Learning Progressions (Winter 2027 V2, Strands A-E). Classifications only: the statements' text is not in this repository. See docs/learning-progressions.md.",
+ "tiers": {
+  "S": "sensed by an existing move (ref: move ids)",
+  "G": "measured by a gauge (ref: gauge ids, src/sensing/lp-gauges.js; datasetProfile is src/codap/dataset-profile.js)",
+  "B": "buildable from CODAP with more work (how)",
+  "N": "needs other evidence (cat)"
+ },
+ "cats": {
+  "words": "the student's own words",
+  "knowledge": "knowing or recognizing (assessment items)",
+  "offline": "work outside CODAP",
+  "othertool": "methods or tools beyond CODAP",
+  "task": "the task's question"
+ },
+ "part": "true when the move or gauge covers only the action; `rest` names what the remainder needs (default words)",
+ "classifiedOn": "2026-12-22",
+ "statements": [
+  {
+   "code": "K-2.A.1.1a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "G",
+   "ref": "bothTypes"
+  },
+  {
+   "code": "3-5.A.1.1a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.A.1.1a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.A.1.1a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.A.1.1a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.A.1.1b",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.A.1.1b",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.A.1.1b",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.A.1.1b",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.A.1.1c",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.A.1.1c",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.A.1.2a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.1.2a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.1.2a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.1.2a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.1.2a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.1.2b",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.1.2b",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.1.2b",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.1.2b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.1.2c",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.1.3a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.1.3a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.1.3a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.1.3a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.1.3a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.1.3b",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.1.4a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.1.4a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.4",
+   "tier": "N",
+   "cat": "task",
+   "note": "Which attributes a student graphs is sensed; whether they are \"of interest\" depends on the question"
+  },
+  {
+   "code": "6-8.A.1.4a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.1.4a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.1.4a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.4",
+   "tier": "G",
+   "ref": "multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.A.1.4b",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.1.5a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.A.1.5a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.A.1.5a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.A.1.5a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.A.1.5a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.A.1.5b",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.A.1.5b",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.A.1.5b",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.A.1.5b",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.A.1.5b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.A.1.5c",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.A.1.5c",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.A.1.5d",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.A.2.1a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.2.1a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.2.1a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.2.1a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.1a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.2.1b",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.2.1b",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.2.1b",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.2.1b",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.1b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.2.2a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.2.2a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.2.2a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.2.2a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.2a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.2.2b",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.2.2b",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.2b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.2.3a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.2.3a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.2.3a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.2.3a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.3a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.3b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.2.3c",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.3.1a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.3.1a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.3.1",
+   "tier": "S",
+   "ref": "any",
+   "part": true,
+   "rest": "words",
+   "note": "Moves show organizing and graphing happened; the plan needs the student's words"
+  },
+  {
+   "code": "6-8.A.3.1a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.3.1",
+   "tier": "S",
+   "ref": "filtering calculating",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.A.3.1a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.3.1a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.3.1b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.3.2a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.3.2",
+   "tier": "G",
+   "ref": "multipleViews"
+  },
+  {
+   "code": "3-5.A.3.2a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.3.2a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.3.2",
+   "tier": "G",
+   "ref": "cycles",
+   "part": true,
+   "rest": "knowledge",
+   "note": "Cycling is sensed; \"recognize\" needs the student to say so"
+  },
+  {
+   "code": "9-10.A.3.2a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.3.2",
+   "tier": "G",
+   "ref": "cycles",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.A.3.2a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.3.3a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.3.3a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.3.3a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.3.3a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.3.3",
+   "tier": "G",
+   "ref": "cycles",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.A.3.3a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.3.4a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.3.4a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.3.4a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.3.4a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.3.4a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.3.4b",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.3.4b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.3.5a",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.A.3.5a",
+   "band": "3-5",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.3.5a",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.A.3.5a",
+   "band": "9-10",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "11-12.A.3.5a",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.A.3.5b",
+   "band": "K-2",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.A.3.5b",
+   "band": "6-8",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.A.3.5b",
+   "band": "11-12",
+   "strand": "A",
+   "concept": "A.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.B.1.1a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.1.1a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "B",
+   "how": "Sense the student's own table edits (createCases, updateCases), which the sensor ignores now"
+  },
+  {
+   "code": "6-8.B.1.1a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "B",
+   "how": "Compare cases hidden or deleted with the distribution they came from (e.g. beyond 1.5 IQR)",
+   "also": "filtering",
+   "part": true
+  },
+  {
+   "code": "9-10.B.1.1a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "B",
+   "how": "Read formulas and filters for tests of blanks or missing-value codes (e.g. 99999, \"NA\")",
+   "also": "filtering calculating",
+   "part": true
+  },
+  {
+   "code": "11-12.B.1.1a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.1.1b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.1.1b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "B",
+   "how": "Sense the student's own table edits (createCases, updateCases), which the sensor ignores now"
+  },
+  {
+   "code": "9-10.B.1.1b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.B.1.1b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.1.2a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "B",
+   "how": "Sense case card tiles and the cases a student enters in them"
+  },
+  {
+   "code": "3-5.B.1.2a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "B",
+   "how": "Sense a dataset the student creates and fills in, and its attributes"
+  },
+  {
+   "code": "6-8.B.1.2a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "S",
+   "ref": "hierarchy grouping",
+   "note": "In CODAP, dragging a categorical attribute left restructures the table into groups"
+  },
+  {
+   "code": "9-10.B.1.2a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "S",
+   "ref": "merging",
+   "part": true,
+   "rest": "knowledge",
+   "note": "A lookup formula uses a key; understanding primary and foreign keys needs more"
+  },
+  {
+   "code": "11-12.B.1.2a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.1.2b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "G",
+   "ref": "derivedCategory",
+   "part": true,
+   "rest": "offline",
+   "note": "Physical sorting at K-2; in CODAP, recoding responses into categories is a formula"
+  },
+  {
+   "code": "6-8.B.1.2b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "S",
+   "ref": "hierarchy",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.B.1.2b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "B",
+   "how": "Sense a hierarchy being undone (collections removed or attributes dragged back)"
+  },
+  {
+   "code": "11-12.B.1.2b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.1.2c",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.B.1.2c",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.B.1.2c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.2",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.1.3a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "N",
+   "cat": "offline",
+   "note": "Physical case cards; the CODAP equivalent is grouping (3-5.B.1.3a)"
+  },
+  {
+   "code": "3-5.B.1.3a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "S",
+   "ref": "grouping sorting",
+   "note": "The statement's own example is the Roller Coasters data"
+  },
+  {
+   "code": "6-8.B.1.3a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "G",
+   "ref": "derivedCategory derivedThenGrouped",
+   "note": "Bins made with a formula are sensed; CODAP's built-in binning of a graph is not"
+  },
+  {
+   "code": "9-10.B.1.3a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "G",
+   "ref": "derivedCategory"
+  },
+  {
+   "code": "11-12.B.1.3a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "S",
+   "ref": "merging",
+   "note": "Joining by a key with lookupByKey()"
+  },
+  {
+   "code": "K-2.B.1.3b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "N",
+   "cat": "offline",
+   "note": "Physical case cards; the CODAP equivalent is sorting"
+  },
+  {
+   "code": "6-8.B.1.3b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "S",
+   "ref": "calculating"
+  },
+  {
+   "code": "9-10.B.1.3b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "S",
+   "ref": "filtering",
+   "part": true,
+   "rest": "task",
+   "note": "Whether the subset is \"relevant to the problem\" depends on the question"
+  },
+  {
+   "code": "11-12.B.1.3b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.3",
+   "tier": "B",
+   "how": "Sense many cases added to an existing dataset at once (a paste or import of new observations)"
+  },
+  {
+   "code": "K-2.B.1.4a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.1.4",
+   "tier": "G",
+   "ref": "frequencyTable"
+  },
+  {
+   "code": "3-5.B.1.4a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.1.4",
+   "tier": "G",
+   "ref": "groupMeasure"
+  },
+  {
+   "code": "6-8.B.1.4a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.1.4",
+   "tier": "G",
+   "ref": "groupSummary"
+  },
+  {
+   "code": "9-10.B.1.4a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.1.4",
+   "tier": "G",
+   "ref": "groupSummary"
+  },
+  {
+   "code": "11-12.B.1.4a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.1.4",
+   "tier": "S",
+   "ref": "calculating",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "3-5.B.1.4b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.1.4",
+   "tier": "G",
+   "ref": "groupMeasure",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.B.2.1a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.B.2.1a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "task"
+  },
+  {
+   "code": "6-8.B.2.1a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.2.1a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.2.1a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.B.2.1b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "task"
+  },
+  {
+   "code": "9-10.B.2.1b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.2.1b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.2.1c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.B.2.2a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.B.2.2a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples"
+  },
+  {
+   "code": "6-8.B.2.2a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples"
+  },
+  {
+   "code": "9-10.B.2.2a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.2.2a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "3-5.B.2.2b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.2.2b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.B.2.2b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "B",
+   "how": "Sense slider changes and simulation-plugin settings, then the data they generate"
+  },
+  {
+   "code": "11-12.B.2.2b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.2.2c",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.2.2c",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "11-12.B.2.2c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.B.2.2d",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.2.2e",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "K-2.B.2.3a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.2.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.2.3a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.2.3a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.B.2.3a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "11-12.B.2.3a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "K-2.B.2.4a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.B.2.4a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "S",
+   "ref": "addingData",
+   "part": true,
+   "rest": "offline"
+  },
+  {
+   "code": "6-8.B.2.4a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "S",
+   "ref": "addingData",
+   "part": true,
+   "rest": "offline"
+  },
+  {
+   "code": "9-10.B.2.4a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "S",
+   "ref": "addingData",
+   "part": true,
+   "rest": "offline"
+  },
+  {
+   "code": "11-12.B.2.4a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "K-2.B.2.4b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.2.4b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.B.2.4b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.2.4b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.2.4b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.2.4c",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.B.2.4c",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "11-12.B.2.4c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.2.4d",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.2.4",
+   "tier": "S",
+   "ref": "merging addingData",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.B.3.1a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.3.1a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.B.3.1a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.B.3.1a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "B",
+   "how": "Sense attribute descriptions and units being written (updateAttributes with a description)"
+  },
+  {
+   "code": "11-12.B.3.1a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "K-2.B.3.1b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.3.1b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.3.1b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.B.3.1c",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.B.3.1c",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.3.1c",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.B.3.1d",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "K-2.B.3.2a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.B.3.2a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.B.3.2a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.3.2a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.B.3.2a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "S",
+   "ref": "summarizing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.B.3.2b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.3.2b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.3.2b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "S",
+   "ref": "summarizing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.B.3.2c",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.3.2c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.B.3.3a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.B.3.3a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.B.3.3a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.3.3a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.3.3a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.B.3.3b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.B.3.3b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.B.3.3b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.3.3b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.B.3.3b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.B.4.1a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "G",
+   "ref": "datasetProfile",
+   "note": "A fact about the task's data, not the student"
+  },
+  {
+   "code": "3-5.B.4.1a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "G",
+   "ref": "datasetProfile",
+   "part": true,
+   "rest": "task"
+  },
+  {
+   "code": "6-8.B.4.1a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "B",
+   "how": "Read formulas and filters for tests of blanks or missing-value codes (e.g. 99999, \"NA\")"
+  },
+  {
+   "code": "9-10.B.4.1a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "G",
+   "ref": "datasetProfile",
+   "part": true,
+   "rest": "task"
+  },
+  {
+   "code": "11-12.B.4.1a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "3-5.B.4.1b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.4.1b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.B.4.1b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "B",
+   "how": "Order in the log of cleaning moves before a join (needs table edits sensed)",
+   "also": "merging",
+   "part": true
+  },
+  {
+   "code": "11-12.B.4.1b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.B.4.1c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.4.2a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "G",
+   "ref": "bothTypes",
+   "part": true,
+   "rest": "task",
+   "note": "The gauge sees which types were graphed; the statement is about the dataset given"
+  },
+  {
+   "code": "3-5.B.4.2a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "S",
+   "ref": "removingAttribute",
+   "part": true,
+   "rest": "task"
+  },
+  {
+   "code": "6-8.B.4.2a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "S",
+   "ref": "calculating",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.B.4.2a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "G",
+   "ref": "timeGraph"
+  },
+  {
+   "code": "11-12.B.4.2a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "S",
+   "ref": "calculating",
+   "part": true,
+   "rest": "words",
+   "note": "An expected-value model can be built with formulas"
+  },
+  {
+   "code": "3-5.B.4.2b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "G",
+   "ref": "bothTypes"
+  },
+  {
+   "code": "6-8.B.4.2b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "G",
+   "ref": "multiVar",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.B.4.2b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.B.4.2b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "S",
+   "ref": "merging calculating",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.B.4.2c",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.B.4.2c",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "S",
+   "ref": "merging",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.B.4.2c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.2",
+   "tier": "S",
+   "ref": "calculating",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.B.4.3a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "G",
+   "ref": "datasetProfile"
+  },
+  {
+   "code": "3-5.B.4.3a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "G",
+   "ref": "datasetProfile"
+  },
+  {
+   "code": "6-8.B.4.3a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "G",
+   "ref": "datasetProfile"
+  },
+  {
+   "code": "9-10.B.4.3a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "G",
+   "ref": "datasetProfile"
+  },
+  {
+   "code": "11-12.B.4.3a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "G",
+   "ref": "datasetProfile"
+  },
+  {
+   "code": "3-5.B.4.3b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.B.4.3b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "S",
+   "ref": "grouping",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "9-10.B.4.3b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.B.4.3b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.3",
+   "tier": "S",
+   "ref": "selecting filtering",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.B.4.4a",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "N",
+   "cat": "task"
+  },
+  {
+   "code": "3-5.B.4.4a",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "S",
+   "ref": "merging"
+  },
+  {
+   "code": "6-8.B.4.4a",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "S",
+   "ref": "hierarchy summarizing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.B.4.4a",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "S",
+   "ref": "merging",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.B.4.4a",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.B.4.4b",
+   "band": "K-2",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "G",
+   "ref": "derivedCategory"
+  },
+  {
+   "code": "3-5.B.4.4b",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "S",
+   "ref": "calculating"
+  },
+  {
+   "code": "6-8.B.4.4b",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "G",
+   "ref": "derivedCategory"
+  },
+  {
+   "code": "9-10.B.4.4b",
+   "band": "9-10",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "G",
+   "ref": "derivedCategory",
+   "part": true,
+   "rest": "words",
+   "note": "\"Student-relatable benchmarks\" need the student's reasons"
+  },
+  {
+   "code": "11-12.B.4.4b",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "3-5.B.4.4c",
+   "band": "3-5",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.B.4.4c",
+   "band": "6-8",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "G",
+   "ref": "derivedThenGrouped",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "11-12.B.4.4c",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.B.4.4d",
+   "band": "11-12",
+   "strand": "B",
+   "concept": "B.4.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.1.1a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.C.1.1a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "G",
+   "ref": "center frequencyTable"
+  },
+  {
+   "code": "6-8.C.1.1a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.C.1.1a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "G",
+   "ref": "center frequencyTable",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "11-12.C.1.1a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "G",
+   "ref": "meanMedian",
+   "part": true,
+   "rest": "words",
+   "note": "Showing both is sensed; exploring sensitivity also needs an outlier removed or the student's account"
+  },
+  {
+   "code": "K-2.C.1.1b",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.1.1b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.1.1b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.1",
+   "tier": "G",
+   "ref": "meanMedian",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.C.1.2a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.1.2a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.1.2",
+   "tier": "G",
+   "ref": "spread",
+   "note": "A range formula, max(...) - min(...)"
+  },
+  {
+   "code": "6-8.C.1.2a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.2",
+   "tier": "G",
+   "ref": "boxPlot",
+   "part": true,
+   "rest": "words",
+   "note": "A box plot marks outliers; identifying them needs the student's words"
+  },
+  {
+   "code": "9-10.C.1.2a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.2",
+   "tier": "G",
+   "ref": "spread"
+  },
+  {
+   "code": "11-12.C.1.2a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.2",
+   "tier": "G",
+   "ref": "boxPlot",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.C.1.2b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.2",
+   "tier": "G",
+   "ref": "spread boxPlot",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.C.1.3a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.1.3a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.1.3a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.1.3a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.1.3a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.1.3b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.C.1.4a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.1.4a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.1.4",
+   "tier": "G",
+   "ref": "proportions"
+  },
+  {
+   "code": "6-8.C.1.4a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.4",
+   "tier": "G",
+   "ref": "frequencyTable"
+  },
+  {
+   "code": "9-10.C.1.4a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.4",
+   "tier": "G",
+   "ref": "proportions",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.C.1.4a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.C.1.5a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.C.1.5a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.1.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.1.5a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.5",
+   "tier": "B",
+   "how": "Read formulas that count blanks (e.g. count(Duration = \"\"))"
+  },
+  {
+   "code": "9-10.C.1.5a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.5",
+   "tier": "B",
+   "how": "Read formulas and filters for tests of blanks or missing-value codes (e.g. 99999, \"NA\")",
+   "part": true
+  },
+  {
+   "code": "11-12.C.1.5a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.1.5b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.C.1.6a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.1.6a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.1.6",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.C.1.6a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.1.6",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.C.1.6a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.1.6",
+   "tier": "G",
+   "ref": "timeGraph map",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.C.1.6a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.C.2.1a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.2.1a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.1",
+   "tier": "G",
+   "ref": "scatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.C.2.1a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.1",
+   "tier": "G",
+   "ref": "groupCompare",
+   "part": true,
+   "rest": "words",
+   "note": "Graphing a numeric attribute split by groups is sensed; the reasoning needs the student's words"
+  },
+  {
+   "code": "9-10.C.2.1a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.1",
+   "tier": "G",
+   "ref": "groupMeasure"
+  },
+  {
+   "code": "11-12.C.2.1a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.1",
+   "tier": "B",
+   "how": "Sense randomization or scrambler plugin runs on two categorical attributes"
+  },
+  {
+   "code": "K-2.C.2.2a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.2.2a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.C.2.2a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "G",
+   "ref": "singleVar boxPlot"
+  },
+  {
+   "code": "9-10.C.2.2a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "G",
+   "ref": "spread"
+  },
+  {
+   "code": "11-12.C.2.2a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.C.2.2b",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.2.2b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "G",
+   "ref": "groupCompare",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "9-10.C.2.2b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.C.2.2b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.2",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "K-2.C.2.3a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.2.3a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "G",
+   "ref": "timeGraph"
+  },
+  {
+   "code": "6-8.C.2.3a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "G",
+   "ref": "center",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.C.2.3a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "G",
+   "ref": "groupSummary proportions",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.C.2.3a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "G",
+   "ref": "lineOfBestFit",
+   "part": true,
+   "rest": "words",
+   "note": "A least-squares line is sensed; \"conduct regression analysis\" needs more"
+  },
+  {
+   "code": "K-2.C.2.3b",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.2.3b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "S",
+   "ref": "representing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.C.2.3b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "G",
+   "ref": "scatter lineOfBestFit"
+  },
+  {
+   "code": "9-10.C.2.3b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "G",
+   "ref": "scatter colorScatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.C.2.3b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "3-5.C.2.3c",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.3",
+   "tier": "S",
+   "ref": "any",
+   "note": "Any sensed move is use of CODAP, which the statement names"
+  },
+  {
+   "code": "K-2.C.2.4a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.2.4a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "6-8.C.2.4a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "9-10.C.2.4a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "G",
+   "ref": "timeGraph",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.C.2.4a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.2.4b",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.2.4b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.C.2.4b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "9-10.C.2.4b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "G",
+   "ref": "map",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "K-2.C.2.4c",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.2.4",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.2.5a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.2.5",
+   "tier": "N",
+   "cat": "othertool",
+   "note": "A decision-tree tool; a CODAP plugin for trees could be sensed if one is used"
+  },
+  {
+   "code": "6-8.C.2.5a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.2.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "9-10.C.2.5a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.2.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.C.2.5a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.2.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.3.1a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.3.1a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "S",
+   "ref": "sorting grouping",
+   "part": true,
+   "rest": "words",
+   "note": "Sensed; \"to answer questions\" needs the question"
+  },
+  {
+   "code": "6-8.C.3.1a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples"
+  },
+  {
+   "code": "9-10.C.3.1a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.3.1a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "3-5.C.3.1b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.3.1b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "G",
+   "ref": "spread center",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.C.3.1c",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.C.3.2a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.3.2a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.3.2",
+   "tier": "G",
+   "ref": "spread",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.C.3.2a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.2",
+   "tier": "G",
+   "ref": "groupSpread boxPlot"
+  },
+  {
+   "code": "9-10.C.3.2a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.2",
+   "tier": "G",
+   "ref": "groupMeasure groupSpread"
+  },
+  {
+   "code": "11-12.C.3.2a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.3.2",
+   "tier": "S",
+   "ref": "modeling",
+   "part": true,
+   "rest": "words",
+   "note": "Residual plots match the model rule (inferred)"
+  },
+  {
+   "code": "3-5.C.3.3a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.3.3a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.3.3a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.3.3a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "S",
+   "ref": "modeling",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "3-5.C.3.3b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.3.3b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.3.3b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.3.3b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "S",
+   "ref": "modeling",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.C.3.3c",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.3.3c",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "9-10.C.3.3d",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.3",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "6-8.C.3.4a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.C.3.4a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.C.3.4a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.C.3.4b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.C.4.1a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "G",
+   "ref": "center frequencyTable",
+   "note": "Also summarizing formulas"
+  },
+  {
+   "code": "6-8.C.4.1a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "G",
+   "ref": "groupMeasure groupSummary"
+  },
+  {
+   "code": "9-10.C.4.1a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "G",
+   "ref": "scatter groupCompare",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.C.4.1a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "6-8.C.4.1b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "G",
+   "ref": "singleVar"
+  },
+  {
+   "code": "9-10.C.4.1b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "S",
+   "ref": "filtering calculating hierarchy",
+   "note": "Cleaning and wrangling moves"
+  },
+  {
+   "code": "11-12.C.4.1b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "S",
+   "ref": "any",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.C.4.1c",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "G",
+   "ref": "scatter groupCompare",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.C.4.1c",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.1",
+   "tier": "G",
+   "ref": "multiVar"
+  },
+  {
+   "code": "6-8.C.4.2a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.4.2a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.4.2a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.4.3a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.4.3a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.4.4a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.4.4",
+   "tier": "N",
+   "cat": "task"
+  },
+  {
+   "code": "6-8.C.4.4a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.4",
+   "tier": "N",
+   "cat": "task"
+  },
+  {
+   "code": "9-10.C.4.4a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.4",
+   "tier": "N",
+   "cat": "task"
+  },
+  {
+   "code": "11-12.C.4.4a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.4",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.C.4.4b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.4.5a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "9-10.C.4.5a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.C.4.5a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "6-8.C.4.5b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "9-10.C.4.5b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.C.4.5b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.4.6a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.C.4.6a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.4.6a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.4.6a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.4.6a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "6-8.C.4.6b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.C.4.6b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.C.4.6b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.4.6c",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.4.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.C.5.1a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.C.5.1a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.C.5.1a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "G",
+   "ref": "scatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.C.5.1a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "G",
+   "ref": "lineOfBestFit",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "11-12.C.5.1a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.5.1b",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.C.5.1b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.C.5.1b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.C.5.1b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.C.5.1b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.C.5.1c",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.C.5.1c",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.C.5.1c",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.C.5.1c",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.5.1",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.C.5.2a",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.5.2a",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.5.2a",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "G",
+   "ref": "scatter multiVar",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.C.5.2a",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "G",
+   "ref": "lineOfBestFit",
+   "part": true,
+   "rest": "words",
+   "note": "Least-squares lines and plotted functions are sensed; linear vs non-linear needs the student's account"
+  },
+  {
+   "code": "11-12.C.5.2a",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.5.2b",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.C.5.2b",
+   "band": "3-5",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.C.5.2b",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "S",
+   "ref": "summarizing calculating"
+  },
+  {
+   "code": "9-10.C.5.2b",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "B",
+   "how": "Sense a movable line or plotted function being adjusted, and residuals being shown, on the same graph",
+   "also": "modeling",
+   "part": true
+  },
+  {
+   "code": "11-12.C.5.2b",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.C.5.2c",
+   "band": "K-2",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "6-8.C.5.2c",
+   "band": "6-8",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "B",
+   "how": "Sense a movable line or plotted function being adjusted, and residuals being shown, on the same graph"
+  },
+  {
+   "code": "9-10.C.5.2c",
+   "band": "9-10",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "B",
+   "how": "Sense a movable line or plotted function being adjusted, and residuals being shown, on the same graph"
+  },
+  {
+   "code": "11-12.C.5.2c",
+   "band": "11-12",
+   "strand": "C",
+   "concept": "C.5.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.1a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.D.1.1a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.1.1a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.1a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.1a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.1a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.2a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.D.1.2a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.1.2a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.2a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.2a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.2a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.2b",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.2b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.2b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.2b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.2c",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.1.3a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.3a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.3a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.3a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.3b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.3",
+   "tier": "S",
+   "ref": "calculating",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.D.1.3b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.4a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.1.4a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.4a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.4a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.4a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.4b",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.4b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.4b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.4b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.4c",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.4c",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.4c",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.4d",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.5a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "K-2.D.1.5a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.D.1.5a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.1.5a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.1.5a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "11-12.D.1.5a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "Adv.D.1.5b",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "K-2.D.1.5b",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.D.1.5b",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.1.5b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.1.5b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "B",
+   "how": "Sense datasets made by simulation plugins (e.g. CODAP's Sampler) and each new run of samples",
+   "part": true
+  },
+  {
+   "code": "11-12.D.1.5b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.1.5c",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.1.5c",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.D.1.5c",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.1.5d",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.5",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "Adv.D.1.6a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.1.6a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "G",
+   "ref": "scatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.D.1.6a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "G",
+   "ref": "scatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.D.1.6a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.6a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.6b",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.6b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "G",
+   "ref": "scatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.D.1.6b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.6b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.7a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.7",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.1.7a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.7",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.7a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.7",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.1.7a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.7",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.7a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.7",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.1.7b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.7",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.1.8a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "3-5.D.1.8a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.1.8a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "G",
+   "ref": "colorScatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.D.1.8a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.D.1.8a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "Adv.D.1.8b",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "6-8.D.1.8b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "G",
+   "ref": "colorScatter",
+   "note": "\"Identify patterns\" needs the student's words"
+  },
+  {
+   "code": "9-10.D.1.8b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "G",
+   "ref": "scatter lineOfBestFit",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.D.1.8b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "Adv.D.1.8c",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "6-8.D.1.8c",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "G",
+   "ref": "groupFits",
+   "part": true,
+   "rest": "words",
+   "note": "CODAP draws one least-squares line per legend category"
+  },
+  {
+   "code": "11-12.D.1.8c",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "S",
+   "ref": "modeling",
+   "part": true,
+   "rest": "words",
+   "note": "A plotted function is sensed (inferred op name)"
+  },
+  {
+   "code": "11-12.D.1.8d",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.1.8",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.D.2.1a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.2.1a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.1a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.1a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.2.1a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.2.1b",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.1b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.1b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.2.1b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.2.1c",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.1c",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.2.2a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.D.2.2a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.D.2.2a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.2a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.2a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "G",
+   "ref": "multiVar",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.D.2.2a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.2.2b",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.2.2b",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.2b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.2b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.2.2b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.2.3a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.3a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.3a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.2.3a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.D.2.4a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.2.4a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.4a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.4a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.2.4a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.2.4b",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.2.4b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.2.4b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.2.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.D.3.1a",
+   "band": "K-2",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.3.1a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.1a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.3.1a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.1a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.1b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.3.1b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.1b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.1c",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.3.2a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.3.2a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.2a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.3.2a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.2a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.2b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.2b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.D.3.3a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.D.3.3a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.3.3a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.3.3a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.D.3.3a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.3.3b",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.3.3b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.D.3.3b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.3.3c",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "Adv.D.3.4a",
+   "band": "Advanced",
+   "strand": "D",
+   "concept": "D.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.4a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.3.4a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.4a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.4",
+   "tier": "S",
+   "ref": "calculating addingData",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.D.3.4b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.5a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.3.5a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.5a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.D.3.5b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.5b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.D.3.6a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.6",
+   "tier": "G",
+   "ref": "subsetCompare groupMeasure",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.D.3.6a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.6",
+   "tier": "G",
+   "ref": "subsetCompare",
+   "note": "A measure on a graph with cases hidden, compared with the full data"
+  },
+  {
+   "code": "11-12.D.3.6a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.6",
+   "tier": "G",
+   "ref": "groupFits",
+   "part": true,
+   "rest": "words",
+   "note": "A trend with and without groups is the setting for Simpson's paradox; explaining it needs words"
+  },
+  {
+   "code": "9-10.D.3.6b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.D.3.6b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.D.3.7a",
+   "band": "3-5",
+   "strand": "D",
+   "concept": "D.3.7",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.D.3.7a",
+   "band": "6-8",
+   "strand": "D",
+   "concept": "D.3.7",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.3.7a",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.7",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.D.3.7a",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.7",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.D.3.7b",
+   "band": "9-10",
+   "strand": "D",
+   "concept": "D.3.7",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "11-12.D.3.7b",
+   "band": "11-12",
+   "strand": "D",
+   "concept": "D.3.7",
+   "tier": "N",
+   "cat": "othertool"
+  },
+  {
+   "code": "Adv.E.1.1a",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.1.1a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.E.1.1a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "categoricalGraph"
+  },
+  {
+   "code": "6-8.E.1.1a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "multiVar"
+  },
+  {
+   "code": "9-10.E.1.1a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "S",
+   "ref": "representing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.E.1.1a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "S",
+   "ref": "modeling",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "Adv.E.1.1b",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.1.1b",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "categoricalGraph",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "3-5.E.1.1b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "colorByCategory"
+  },
+  {
+   "code": "6-8.E.1.1b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.E.1.1b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "lineOfBestFit"
+  },
+  {
+   "code": "11-12.E.1.1b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.1.1c",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "shading"
+  },
+  {
+   "code": "6-8.E.1.1c",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.1",
+   "tier": "G",
+   "ref": "map"
+  },
+  {
+   "code": "K-2.E.1.2a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.E.1.2a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.1.2a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "G",
+   "ref": "singleVar",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.E.1.2a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "G",
+   "ref": "singleVar",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "11-12.E.1.2a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "G",
+   "ref": "groupSummary multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "3-5.E.1.2b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "S",
+   "ref": "representing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.E.1.2b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "G",
+   "ref": "center spread",
+   "note": "Center and spread shown on a graph"
+  },
+  {
+   "code": "9-10.E.1.2b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.1.2b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "S",
+   "ref": "filtering",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.E.1.2c",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.2",
+   "tier": "G",
+   "ref": "scatter",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "Adv.E.1.3a",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.1.3a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.E.1.3a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.E.1.3a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "B",
+   "how": "Sense graph and axis titles being edited"
+  },
+  {
+   "code": "9-10.E.1.3a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.1.3a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.E.1.3b",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "S",
+   "ref": "selecting",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "3-5.E.1.3b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "G",
+   "ref": "colorByCategory",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.E.1.3b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "G",
+   "ref": "colorByCategory shading",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.E.1.3b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.E.1.3b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "G",
+   "ref": "shading",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "9-10.E.1.3c",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.E.1.3c",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.3",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "Adv.E.1.4a",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.1.4a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.1.4a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.1.4a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.1.4a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.1.4a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.E.1.4b",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "othertool",
+   "note": "CODAP has no error bars"
+  },
+  {
+   "code": "K-2.E.1.4b",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.1.4b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.1.4b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.1.4b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.1.4b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.E.1.4c",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "othertool",
+   "note": "CODAP has no error bands"
+  },
+  {
+   "code": "3-5.E.1.4c",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "G",
+   "ref": "bothTypes",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.E.1.4c",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.4",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.E.1.5a",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.1.5a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "G",
+   "ref": "multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "3-5.E.1.5a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "G",
+   "ref": "multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.E.1.5a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "G",
+   "ref": "multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.E.1.5a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "B",
+   "how": "Sense axis rescaling (dragging or typing axis bounds)",
+   "part": true
+  },
+  {
+   "code": "11-12.E.1.5a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "G",
+   "ref": "multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "Adv.E.1.5b",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "B",
+   "how": "Sense bin-width changes on binned dot plots and histograms",
+   "part": true,
+   "note": "uncoded in the sheet; label assigned here"
+  },
+  {
+   "code": "K-2.E.1.5b",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.1.5b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.1.5b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.1.5b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.5",
+   "tier": "G",
+   "ref": "groupCompare",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.E.1.6a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.1.6",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "3-5.E.1.6a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.1.6",
+   "tier": "G",
+   "ref": "bothTypes"
+  },
+  {
+   "code": "6-8.E.1.6a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.1.6a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.1.6a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.6",
+   "tier": "G",
+   "ref": "bothTypes",
+   "part": true,
+   "rest": "knowledge"
+  },
+  {
+   "code": "11-12.E.1.6b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.1.6",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.2.1a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.1a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.1a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.2.1a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.1a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.2.1b",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.1b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.1b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.E.2.2a",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "G",
+   "ref": "multiVar",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.E.2.2a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.2a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.2a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.2.2a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.2a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.2.2b",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.2b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.2b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "S",
+   "ref": "representing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "9-10.E.2.2b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.2b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.2c",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.2c",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.2.2c",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.2c",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.2d",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.2e",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.2.3a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.3a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.3a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.2.3a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.3a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.2.3b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.2.3b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.2.3b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.2.3b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.2.3",
+   "tier": "G",
+   "ref": "multipleViews",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "K-2.E.3.1a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.3.1a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.3.1a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.3.1a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.3.1a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.3.1b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.3.1b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.3.1b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.3.1b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.3.1c",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.3.1c",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.3.1c",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.3.1d",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.1",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "K-2.E.3.2a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.3.2a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "S",
+   "ref": "representing",
+   "part": true,
+   "rest": "words"
+  },
+  {
+   "code": "6-8.E.3.2a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.E.3.2a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.3.2a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "3-5.E.3.2b",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "6-8.E.3.2b",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "9-10.E.3.2b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "11-12.E.3.2b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.2",
+   "tier": "N",
+   "cat": "words"
+  },
+  {
+   "code": "Adv.E.3.3a",
+   "band": "Advanced",
+   "strand": "E",
+   "concept": "E.3.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.E.3.3a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.3",
+   "tier": "S",
+   "ref": "addingData",
+   "part": true,
+   "rest": "offline"
+  },
+  {
+   "code": "11-12.E.3.3a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "9-10.E.3.3b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.3",
+   "tier": "S",
+   "ref": "addingData merging",
+   "part": true,
+   "rest": "offline"
+  },
+  {
+   "code": "11-12.E.3.3b",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.3",
+   "tier": "N",
+   "cat": "offline"
+  },
+  {
+   "code": "K-2.E.3.4a",
+   "band": "K-2",
+   "strand": "E",
+   "concept": "E.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "3-5.E.3.4a",
+   "band": "3-5",
+   "strand": "E",
+   "concept": "E.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "6-8.E.3.4a",
+   "band": "6-8",
+   "strand": "E",
+   "concept": "E.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.E.3.4a",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "11-12.E.3.4a",
+   "band": "11-12",
+   "strand": "E",
+   "concept": "E.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  },
+  {
+   "code": "9-10.E.3.4b",
+   "band": "9-10",
+   "strand": "E",
+   "concept": "E.3.4",
+   "tier": "N",
+   "cat": "knowledge"
+  }
+ ]
+}

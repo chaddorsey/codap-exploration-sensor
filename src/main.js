@@ -2,6 +2,7 @@ import './styles.css';
 import { createCodapConnection } from './codap/connection.js';
 import { ensureLogTable, writeLogEntries, LOG_CONTEXT } from './codap/log-table.js';
 import { attributeType } from './codap/attribute-type.js';
+import { profileDatasets } from './codap/dataset-profile.js';
 import { ExplorationClassifier } from './model/exploration-classifier.js';
 import {
   classifyMove, needsAttributeType, needsDatasetCountCheck, withAttributeType,
@@ -22,7 +23,20 @@ let unwritten = [];
 // The last 200 raw notifications, for checking what CODAP sends when adding a
 // new move rule: run `__explorationSensor.raw` in the plugin frame's console.
 const raw = [];
-window.__explorationSensor = { raw, log, classifier, codap, get datasetCount() { return datasetCount; } };
+window.__explorationSensor = { raw, log, classifier, codap, profile: () => refreshProfile(),
+  get datasetCount() { return datasetCount; } };
+
+// Size and completeness of the student's datasets: context for the
+// learning-progression gauges (src/codap/dataset-profile.js).
+let profileRun = null;
+function refreshProfile() {
+  if (!codap.connected) return Promise.resolve([]);
+  profileRun ??= profileDatasets(codap)
+    .then((profiles) => { panel.setProfiles(profiles); return profiles; })
+    .catch(() => [])
+    .finally(() => { profileRun = null; });
+  return profileRun;
+}
 
 // Every notification feeds both the model and the move sensor.
 codap.onNotification((notification) => {
@@ -31,7 +45,7 @@ codap.onNotification((notification) => {
   classifier.observeMessage(notification);
   const sensed = classifyMove(notification);
   if (needsDatasetCountCheck(sensed)) {
-    datasetCountRose().then((rose) => { if (rose) log.add(sensed); });
+    datasetCountRose().then((rose) => { if (rose) { log.add(sensed); refreshProfile(); } });
   } else if (needsAttributeType(sensed)) {
     // Grouping only with a categorical attribute (Erickson et al. 2019 §3.2).
     attributeType(codap, sensed.detail).then((type) => log.add(withAttributeType(sensed, type)));
@@ -81,6 +95,7 @@ const panel = createPanel(document.getElementById('app'), {
       } finally {
         datasetCount = await countDatasets();
         button.disabled = false;
+        refreshProfile();
       }
     },
     async record(checkbox) {
@@ -152,7 +167,10 @@ classifier.start();
 panel.setConnected('connecting');
 codap.connect({ onSlow: () => panel.setConnected('waiting') }).then((state) => {
   panel.setConnected(codap.connected);
-  if (codap.connected) countDatasets().then((n) => { datasetCount = n; });
+  if (codap.connected) {
+    countDatasets().then((n) => { datasetCount = n; });
+    refreshProfile();
+  }
   if (state?.version === STATE_VERSION) {
     log.restore(state.moves ?? []);
     if (state.recording) {
